@@ -83,7 +83,7 @@ public sealed class BotyPlugin : IPlugin
 
                 npc.Shoot(Vector3.Normalize(pozycja - oczy));
                 if (rng.NextDouble() < Celnosc)
-                    cel.Damage(npc, Obrazenia);
+cel.Damage(Obrazenia, npc);
             }
         };
     }
